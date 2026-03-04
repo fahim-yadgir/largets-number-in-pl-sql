@@ -1,0 +1,26 @@
+DECLARE
+    a NUMBER := 10;
+    b NUMBER := 25;
+    c NUMBER := 15;
+    
+    PROCEDURE find_largest(x NUMBER, y NUMBER, z NUMBER) IS
+        largest NUMBER;
+    BEGIN
+        largest := x;
+
+        IF y > largest THEN
+            largest := y;
+        END IF;
+
+        IF z > largest THEN
+            largest := z;
+        END IF;
+
+        DBMS_OUTPUT.PUT_LINE('Largest number is: ' || largest);
+    END find_largest;
+
+BEGIN
+
+    find_largest(a, b, c);
+END;
+/
